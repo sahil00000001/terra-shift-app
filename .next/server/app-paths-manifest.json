@@ -1,0 +1,7 @@
+{
+  "/cockpit/page": "app/cockpit/page.js",
+  "/architecture/page": "app/architecture/page.js",
+  "/page": "app/page.js",
+  "/algorithms/page": "app/algorithms/page.js",
+  "/api/scenario/route": "app/api/scenario/route.js"
+}
